@@ -1,6 +1,6 @@
 {
   "settings": {
-    "name": "EWB-Philly | Static Website Migration",
+    "name": "EWB-Philly",
     "currentPage": "guatemala-project.html",
     "theme": {
       "name": "startm5",
@@ -55,7 +55,7 @@
     "imageResize": true,
     "chatbutton": {},
     "favicon": false,
-    "mbrsiteDomain": "eghlz11vce",
+    "mbrsiteDomain": "nrowljz06z",
     "usedWebp": false,
     "cssOptimize": false,
     "lazyLoad": false,
@@ -7374,11 +7374,11 @@
           "_sourceTheme": "startm5",
           "_customHTML": "<section data-bs-version=\"5.1\" class=\"article12\" group=\"Article\">    \n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n        <input type=\"range\" name=\"textWidth\" title=\"Width\" min=\"4\" max=\"12\" value=\"10\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\">\n        <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\">\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n        <div class=\"row justify-content-center\">\n            <div class=\"col-md-12 col-lg-{{textWidth}}\">\n                <h3 class=\"mbr-section-title mbr-fonts-style mb-4 mt-0\" mbr-if=\"showTitle\" data-app-selector=\".mbr-section-title\" mbr-theme-style=\"display-2\">\n                <b>Framing time</b>\n                </h3>\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-4\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\">The storytelling magic of photos\n                </h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-if=\"showText\" data-app-selector=\".mbr-text\" mbr-theme-style=\"display-7\">The Open Kitchen Sculpture Garden (OKSG), managed by Pedro Ospina of Norris Square Neighborhood Project, is a public space that promotes unity and well-being by supporting creativity, sustainability, education, and food access to the community. One of OKSG’s programs, which are entirely volunteer-led, includes growing produce in the greenhouse on-site and distributing the yield free of charge to local residents, especially those in need. EWB Philly is partnering with OKSG to replace their current greenhouse to better suit the needs of the program. The current greenhouse is in poor condition and is too small to meet the needs of the space.\n<br>\n<br>The project team is in the final phase of the new greenhouse design, which will provide the OKSG with ample space for growing crops and shelter to keep materials out of the elements. This project is expected to conclude in late 2026, so check back soon for more project updates!</p>\n            </div>\n        </div>\n    </div>\n</section>",
           "_cid": "vEz8JzKf6Z",
+          "_anchor": "article12-8q",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "article12-8q"
+          "_params": {}
         },
         {
           "alias": false,
