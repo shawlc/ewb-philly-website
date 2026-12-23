@@ -69,7 +69,7 @@
     "screenshot": "screenshot.png",
     "publishChangesOnly": true,
     "publishType": "local",
-    "publishPath": "file:///C:/Users/shawlc/PycharmProjects/ewb-philly-website/site"
+    "publishPath": "file:///C:/Users/shawlc/PycharmProjects/ewb-philly-website/docs"
   },
   "pages": {
     "index.html": {
